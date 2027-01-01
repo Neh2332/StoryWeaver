@@ -6,7 +6,7 @@ Empowering anyone to create stunning videos with AI. StoryWeaver is a visual, no
 
 ## About this fork
 
-StoryWeaver is a team project, made as a 4th year engineering capstone. This is my fork. The team's repo is [JerryShum/storyweaver](https://github.com/JerryShum/storyweaver).
+StoryWeaver is a team project. This is my fork. The team's repo is [JerryShum/storyweaver](https://github.com/JerryShum/storyweaver).
 
 My merged pull requests there:
 
