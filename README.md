@@ -2,6 +2,19 @@
 
 Empowering anyone to create stunning videos with AI. StoryWeaver is a visual, node-based video creation environment designed to make advanced AI video generation accessible to everyone. By providing an intuitive, interactive canvas, users can easily piece together scenes, craft AI prompts, and orchestrate complex generative workflows to bring their stories to life—no prior video editing experience required.
 
+[Try the demo in your browser](https://personal-portfolio-5v8.pages.dev/demos/storyweaver/)
+
+## About this fork
+
+StoryWeaver is a team project, made as a 4th year engineering capstone. This is my fork. The team's repo is [JerryShum/storyweaver](https://github.com/JerryShum/storyweaver).
+
+My merged pull requests there:
+
+- [Interactive quick start guide](https://github.com/JerryShum/storyweaver/pull/45)
+- [Server-side language filter for prompts](https://github.com/JerryShum/storyweaver/pull/44)
+- [Feedback when regenerating a scene](https://github.com/JerryShum/storyweaver/pull/43)
+- [Share button for stitched videos](https://github.com/JerryShum/storyweaver/pull/42)
+
 ## Key Features
 
 - **Visual Node Editor:** An intuitive drag-and-drop canvas powered by React Flow.
